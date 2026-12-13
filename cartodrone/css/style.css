@@ -1,0 +1,326 @@
+/* =========================================================
+   CartoDrone — feuille de style (À ÉCRIRE)
+   Une seule feuille pour toutes les pages.
+
+   Règle du brief : aucun framework ni bibliothèque CSS
+   (pas de Bootstrap, Tailwind, Bulma…).
+
+   Conseils :
+   - partez de VOTRE maquette : couleurs, polices, espacements ;
+   - déclarez votre charte graphique en variables dans :root
+     (--couleur-principale, --police-titres…) et réutilisez-les ;
+   - écrivez d'abord pour le téléphone (mobile first), puis ajoutez
+     vos points de rupture dans la section RESPONSIVE
+     avec @media (min-width: …) ;
+   - respectez « réduire les animations » (prefers-reduced-motion) ;
+   - les classes ajoutées par le JavaScript (.ouvert, .actif…)
+     sont listées ici, en commentaire, pour s'y retrouver.
+   ========================================================= */
+
+/* ===== VARIABLES : charte graphique ===== */
+
+
+/* ===== BASE ===== */
+
+
+/* ===== EN-TÊTE ET MENU ===== */
+
+
+/* ===== CONTENU ===== */
+
+
+/* ===== FORMULAIRES ===== */
+
+
+/* ===== PIED DE PAGE ===== */
+
+
+/* ===== RESPONSIVE ===== */
+
+/*body{
+  background-image:url("images/4.jpg");
+  font-family: Arial, sans-serif;
+  background-repeat: no-repeat;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  background-size: cover;
+  border-radius: 30px;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    color:white;
+
+}
+.B{
+  display:flex;
+  position: absolute;
+}
+body {
+  width: 300px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  font-family: sans-serif;
+}
+
+p {
+  line-height: 1.4;
+}
+
+a {
+  outline: none;
+  text-decoration: none;
+  padding: 2px 1px 0;
+}
+
+a:link {
+  color: #265301;
+}
+
+a:visited {
+  color: #437a16;
+}
+
+a:focus {
+  border-bottom: 1px solid;
+  background: #bae498;
+}
+
+a:hover {
+  border-bottom: 1px solid;
+  background: #cdfeaa;
+}
+
+a:active {
+  background: #265301;
+  color: #cdfeaa;
+}
+
+body,
+html {
+  margin: 0;
+  font-family: sans-serif;
+}
+*/
+/*
+ul {
+  padding: 0;
+  width: 100%;
+  
+}
+
+li {
+  display: inline;
+}
+
+a {
+  outline: none;
+  text-decoration: none;
+  display: inline-block;
+  width: 19.5%;
+  margin-right: 0.625%;
+  text-align: center;
+  line-height: 3;
+  color: black;
+}
+
+li:last-child a {
+  margin-right: 0;
+}
+
+a:link,
+a:visited,
+a:focus {
+  background: yellow;
+}
+
+a:hover {
+  background: orange;
+}
+
+a:active {
+  background: red;
+  color: white;
+}
+  */
+  .AB p{
+   text-align:center;
+  }
+  ul {
+  padding: 0;
+  list-style-type: none;
+  text-align: center;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+li {
+  flex: auto;
+  
+}
+
+nav a {
+  font-size: 1.2em;
+  padding: 0 5px;
+}
+
+/* styles généraux des liens */
+
+a {
+  text-decoration: none;
+  color: rgb(15, 3, 3);
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+a:link,
+a:visited,
+a:focus {
+  background: rgb(228, 228, 226);
+  
+}
+.AU {
+    font-size: 30px;
+    
+    border-radius: 20px;
+}
+
+.B {
+    font-size: 30px;
+    
+    border-radius: 20px;
+}
+
+.C {
+    font-size: 30px;
+  
+    border-radius: 20px;
+}
+
+.D {
+    font-size: 30px;
+    
+    border-radius: 20px;
+}
+.E{
+    font-size: 30px;
+    
+    border-radius: 20px;
+}
+.G {
+    font-size: 30px;
+    
+    border-radius: 20px;
+}
+.F {
+    font-size: 30px;
+    
+    border-radius: 20px;
+}
+ 
+ header {
+    display: flex;
+    justify-content: space-between;
+    color:white;
+    
+}
+/*
+.search-wrapper {
+  width: 70px;
+  height: 70px;
+  transition: width 0.4s ease;
+}
+
+.search-wrapper.active {
+  width: 350px;
+}
+.search-box {
+  width: 100%;
+  height: 100%;
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px); /*backdrop-filter: blur → effet verre*/
+ 
+*/
+.A{
+  background-color: #293865;
+  height:400px;
+
+  width:1400px;
+}
+.A {
+ position: relative;
+ display: inline-block;
+}
+
+
+.A h1{
+text-align: center;
+color: white;
+  justify-content: center;
+    font-size: 100px;
+
+}
+.A p{
+text-align: center;
+font-size:32px;
+ grid-column-end: auto;
+ color:white;
+}
+
+.C img:hover{
+    gap: 15px;
+     border-radius: 50% 20% / 10% 40%;
+    box-shadow:
+  3px 3px rgb(0, 136, 255),
+  -1em 0 0.4em rgb(22, 89, 108);
+}
+.C p{
+  text-align:center;
+}
+    
+.imp{
+  border-radius:34px;
+  font-size:30px;
+  color:white;
+
+
+  
+}
+.port{
+  border-radius:34px;
+    font-size:30px;
+    color:white;
+}
+body{
+  background-color:white;
+}
+
+
+
+.beta{
+  color:#28301C;
+}
+
+.containe .texte{
+  position:absolute;
+  bottom:30%;
+  left:10%;
+  font-size:30px;
+}
+.containe .carto{
+  position:absolute;
+  bottom:50%;
+  font-size:100px;
+  
+  
+}
+.foot p{
+  text-align:center;
+}
