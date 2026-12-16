@@ -182,7 +182,7 @@ a:focus {
 a:link,
 a:visited,
 a:focus {
-  background: rgb(228, 228, 226);
+  background: white;
   
 }
 .AU {
@@ -278,8 +278,8 @@ font-size:32px;
     gap: 15px;
      border-radius: 50% 20% / 10% 40%;
     box-shadow:
-  3px 3px rgb(0, 136, 255),
-  -1em 0 0.4em rgb(22, 89, 108);
+   3px 3px #706150,
+  -1em 0 0.4em #9a5a10;
 }
 .C p{
   text-align:center;
@@ -288,7 +288,7 @@ font-size:32px;
 .imp{
   border-radius:34px;
   font-size:30px;
-  color:white;
+  color:black;
 
 
   
@@ -296,7 +296,7 @@ font-size:32px;
 .port{
   border-radius:34px;
     font-size:30px;
-    color:white;
+    color:black;
 }
 body{
   background-color:white;
@@ -323,4 +323,110 @@ body{
 }
 .foot p{
   text-align:center;
+}
+.video{
+  display:grid;
+  position:absolute;
+}
+.vid{
+  position:relative;
+
+}
+.trait{
+  text-align: center;
+}
+.trait p{
+  font-size: 32px;
+}
+.trait h3{
+  font-size:45px;
+}
+.carte{
+  text-align: center;
+}
+.carte h3{
+  font-size:36px;
+}
+.page-carto{
+  background-color:#f1e5d8;
+}
+body{
+  background-color:#f1e5d8;
+}
+.XYZ{
+  text-align: center;
+}
+.XYZ img:hover{
+    gap: 15px;
+     border-radius: 50% 20% / 10% 40%;
+    box-shadow:
+  3px 3px #706150,
+  -1em 0 0.4em #9a5a10;
+}
+.ko{
+  text-align: center;
+}
+.ko h1{
+  font-size:45px;
+}
+.ko p{
+  font-size:30px;
+}
+.ko h3{
+  font-size:45px;
+}
+.vida{
+  position:relative;
+  right:20%;
+}
+.fosse{
+  position:absolute;
+}
+.fo{
+  position:relative;
+  right:20%;
+}
+.fos{
+  position:relative;
+  right:20%;
+}
+.textim:hover{
+  position: relative;
+  text-align: left;
+  color:blue;
+}
+.bottom-left{
+  position: absolute;
+  top: 30px;
+  left: 16px;
+}
+.textime:hover{
+  position: relative;
+  text-align: left;
+  color:blue;
+}
+.bottom-left{
+  position: absolute;
+  top: 30px;
+  left: 16px;
+}
+.textima:hover{
+  position: relative;
+  text-align: left;
+  color:white;
+}
+.bottom-left{
+  position: absolute;
+  top: 30px;
+  left: 16px;
+}
+.te:hover{
+  position: relative;
+  text-align: left;
+  color:white;
+}
+.ti{
+  position: absolute;
+  top: 30px;
+  left: 16px;
 }
